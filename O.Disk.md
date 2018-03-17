@@ -38,4 +38,4 @@ Veri JSON biçimine dönüştürülerek depolanır.
 
 ### Uyarı
 O.Disk ile yazacağınız veriler, yerel yığınakta tutulduğu için belge ya da tarayıcı kapatıldığında yok olmaz.
-Genel kullanım niteliğin anlayabilmek için bilmiyorsanız **Window.localStorage** kavramına bakmanız önerilir.
+Genel kullanım niteliğini anlayabilmek için bilmiyorsanız **Window.localStorage** kavramına bakmanız önerilir.
