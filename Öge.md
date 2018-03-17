@@ -15,6 +15,6 @@
 | [[.interval]]	| Öge'ye zaman aralıklı işlev tanımlar	|
 | [[.Class]]	| Öge'ye sınıf/lar ekler/kaldırır	|
 
-Bu yöntemleriny yanı sıra Öge oluşturmak ve değişiklik yapmak en sık yapılan iş olduğu için yazım basitleştirilmiş, kesintisiz yazımlara olanak tanımak için bağlamlar korunmuştur.
+Bu yöntemlerin yanı sıra Öge oluşturmak ve değişiklik yapmak en sık yapılan iş olduğu için yazım yalınlaştırılmış, kesintisiz yazımlara olanak sağlamak için bağlamlar korunmuştur.
 
-Bir Otağ uygulamasında DOM (Belge Nesne Modeli) Ögesi [[Yazı]] ile [doğrudan](Yazı.init) ya da yöntemlerin içinde ([[.has]],[[.layout]]) dolaylı olarak oluşturulabilir. Öge'nin sunulan değerine **[[.val]]** ile erişilebilir
+Bir Otağ uygulamasında DOM (Belge Nesne Kipi) Ögesi [[Yazı]] ile [doğrudan](Yazı.init) ya da yöntemlerin içinde ([[.has]],[[.layout]]) dolaylı olarak oluşturulabilir. Öge'nin sunulan değerine **[[.val]]** ile erişilebilir

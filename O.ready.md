@@ -1,6 +1,6 @@
 **Otag.ready.then(** _İşlev_ **)**
 
-Bir belge yüklenene kadar içine öge koyamayız. Bunun için **DOMContentLoaded** etkinliği ateşlenmiş olması gerekir.
+Bir belge yüklenene kadar içine öge koyamayız. Bunun için **DOMContentLoaded** etkinliğinin çakılması gerekir.
 
 ```javascript
 // Saf JavaScript ile yazılmış
@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded',function(){
 });
 ```
 
-Bu yazımın uzun olması sebebiyle O.ready Sözü vardır. 
+Bu yazışın uzun olması nedeniyle O.ready Sözü vardır. 
 Belge yüklendiğinde Söz çözümlenir. 
 
 
