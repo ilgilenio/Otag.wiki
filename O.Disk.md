@@ -1,9 +1,9 @@
 ## Otag.Disk
 
-Herhangi bir veriyi aygıtın yerel veri yığınağında depolayabilmek ve depolanan bu verileri geri okuyabilmek için tasarlanmıştır.
-Veri JSON formatına dönüştürülerek depolanır.
+Herhangi bir veriyi aygıtın yerel veri yığınağında tutabilmek ve tutulan bu verilere geri erişebilmek için tasarlanmıştır.
+Veri JSON biçimine dönüştürülerek depolanır.
 
-**O.Disk**'e RAM yerine Yerel Yığınakta tutulan bir değişken diyebiliriz
+**O.Disk**' veriyi RAM (Denkgele Erişim Belleği) yerine Yerel Yığınakta (istemci tarayıcısındaki bellekte) tutmaya yarar.
 
 
 ### Kullanım
@@ -20,9 +20,9 @@ Veri JSON formatına dönüştürülerek depolanır.
 			,Dağhan:['Salur','Eymür','Alayuntlu','Yüregir']
 			,Denizhan:['İğdir','Büğdüz','Yıva','Kınık']
 		}
-	}	//Yerel diske Oğuzlar'ı yaz
+	}	//Yerel yığınağa Oğuzlar'ı yaz
 
-	O.Disk.Oğuzlar.Bozoklar.Ayhan // Yerel diskten Oğuzlar'ı oku
+	O.Disk.Oğuzlar.Bozoklar.Ayhan // Yerel Yığınaktan Oğuzlar'ı oku
 	// ['Yazır','Döğer','Dodurga','Yaparlı']
 ```
 
@@ -37,5 +37,5 @@ Veri JSON formatına dönüştürülerek depolanır.
 ```
 
 ### Uyarı
-O.Disk ile yazacağınız veriler yerel yığınakta tutulduğu için belge veya tarayıcı kapatıldığında kaybolmaz.
-Uygun kullanım için **Window.localStorage** araştırmanız/öğrenmeniz önerilir
+O.Disk ile yazacağınız veriler, yerel yığınakta tutulduğu için belge ya da tarayıcı kapatıldığında yok olmaz.
+Genel kullanım niteliğin anlayabilmek için bilmiyorsanız **Window.localStorage** kavramına bakmanız önerilir.
