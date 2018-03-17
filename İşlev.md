@@ -2,5 +2,5 @@ JavaScript dilinde işlevler için bulunan **.bind** **.call** gibi yöntemlere 
 
 | Yöntem        | Açıklama |                           
 | ------------- | --------------------------------------|
-| [[.debounce]]	| İşlevi gecikmeli işleve dönüştürür 	|
-| [[.prom]]		| İşlevi Söze dönüştürür				|
+| [.debounce](İşlev.debounce)	| İşlevi gecikmeli işleve dönüştürür 	|
+| [.prom](İşlev.prom)		| İşlevi Söze dönüştürür				|
