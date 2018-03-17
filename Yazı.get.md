@@ -2,7 +2,7 @@
 
 ['#CSS.Seçici'.**init**](Yazı.init) yöntemi Otağ'da **[[Öge]]** ve **[[Bileşen]]** oluşturma yöntemidir.
 
-'#CSS.Seçici'.**get**] yöntemi ise Otağ'da belgedeki **[[Öge]]**leri getirmek içindir .
+'#CSS.Seçici'.**get** yöntemi ise Otağ'da belgedeki [[Öge]]leri getirmek içindir .
 
 ```css
 a.bilgi{
