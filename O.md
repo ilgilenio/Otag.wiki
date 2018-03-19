@@ -2,10 +2,11 @@
 
 | Yöntem        | Açıklama |                           
 | ------------- | --------------------------------------|
-| [[O.ready]]	| Belge yüklenme Sözü  			|
 | [[O.Time]]	| Zaman Nesnesi  			|
 | [[O.i18n]]	| Uluslararasılaştırma. 		|
 | [[O.Disk]]	| Yerel yığınak nesnesi.		|
-| [[O.combine]]	| 2 Nesneyi birleştirir 		|
+| [[O.ready]]	| Belge yüklenme Sözü  			|
 | [[O.define]]	| Model ya da bileşen tanımlar 		|
+| [[O.combine]]	| Nesneleri birleştirir 		|
 | [[O.req]]	| AJAX İstemcisi 	        	|
+| [[O.toArray]]	| Dizi'ye dönüşüm 	        	|
