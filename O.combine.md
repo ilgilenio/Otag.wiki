@@ -1,4 +1,4 @@
-**O.combine(** {},{}.. **)**
+**O.combine(** {},{}.. **)** => _Birleşik Nesne_ **{}**
 
 Bu işlev **[].concat()** yönteminin nesneler için tasarlanmış olanıdır.
 İstediğiniz kadar nesneyi girdi olarak vererek tek bir nesnede birleştirebilirsiniz.
