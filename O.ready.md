@@ -1,9 +1,9 @@
-**Otag.ready.then(** _İşlev_ **)**
+**Otag.ready.then(** _İşlev_ **)** => **Söz(**_document.body_**)**
 
 Bir belge yüklenene kadar içine öge koyamayız. Bunun için **DOMContentLoaded** etkinliğinin çakılması gerekir.
 
 ```javascript
-// Saf JavaScript ile yazılmış
+// Yalın JavaScript ile yazılmış
 let Öge=document.createElement('div'); 		//Belge yüklenirken oluşturuldu
 Öge.className='Öge';
 
