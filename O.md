@@ -2,6 +2,7 @@
 
 | Yöntem        | Açıklama |                           
 | ------------- | --------------------------------------|
+| [[O.Chain]]	| İşlevleri sırayla işler.		|
 | [[O.Time]]	| Zaman Nesnesi  			|
 | [[O.i18n]]	| Uluslararasılaştırma. 		|
 | [[O.Disk]]	| Yerel yığınak nesnesi.		|
