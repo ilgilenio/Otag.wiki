@@ -20,7 +20,26 @@ ve belge içinde şu şekilde bir Öge oluşturur
 ```html
 <b id="öb" class="rek"></b>
 ```
+div
+-------
+Genel bir etiket olduğu ve en çok kullanılan etiket olduğu için init() yönteminde  öntanımlı olan etiket div'dir.
+Yani eğer bir etiket belirtmezseniz div Öge'si oluşturulur.
+```JavaScript
+let Öge1='Sınıf1 Sınıf2'.init(); 
+let Öge2='div'.init().Class(['Sınıf1','Sınıf2']);
+```
+Yukarıdaki örnekte Öge1; Öge2'nin kolay/kısaltılmış yazımıdır.
 
+Web Bileşenleri ve Keyfi Etiketler
+-------
+Otağ bazı etiketleri tanır. Tanımlamak istediğiniz Web Bileşenleri'ni, tanımadığı etiketleri sınıf saymaması için etiketleri tanımasını sağlayabilirsiniz.
+```JavaScript
+var Öge='Dağ'.init(); //<div class="Dağ"></div>
+O.define('tags','Dağ');
+var Öge='Dağ'.init(); //<Dağ></Dağ>
+```
+
+Öge yöntemlerini doğrudan kullanma
 -------
 Yazı yazdıktan sonra [[Öge]] yöntemlerini direk kullanabilirsiniz, **.init** kendiliğinden çağrılır.
 
@@ -32,7 +51,8 @@ Yani yukarıdaki a ile b yazımı aynı işi yapar.
 
 
 
-### Bileşen Çağırarak Oluşturma
+Bileşen Çağırarak Oluşturma
+-------
 ```JavaScript
 '₺Bileşen.Sınıf#Kimlik'.init(arg1,arg2..)
 ```
@@ -53,3 +73,4 @@ let AğaçListesi='₺List:Ağaç.Ağaçlar'.init()
 ```html
 <div class="Ağaçlar List"></div>
 ```
+
