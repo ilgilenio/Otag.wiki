@@ -32,11 +32,14 @@ Yukarıdaki örnekte Öge1; Öge2'nin kolay/kısaltılmış yazımıdır.
 
 Web Bileşenleri ve Keyfi Etiketler
 -------
-Otağ bazı etiketleri tanır. Tanımlamak istediğiniz Web Bileşenleri'ni, tanımadığı etiketleri sınıf saymaması için etiketleri tanımasını sağlayabilirsiniz.
+Otağ düz yazıyla anlatılmak istenilenin (Sınıf mı Etiket mi) belli olmadığı durumlarda iki şeye bakar
+1. yazı tek sözcük mü yoksa birden fazla sözcük mü içeriyor?
+2. tek sözcük ise büyük harfle mi başlamış
+> Büyük harf/Birden fazla sözcükle anlatılmak istenenin sınıf olduğunu anlar
 ```JavaScript
-var Öge='Dağ'.init(); //<div class="Dağ"></div>
-O.define('tags','Dağ');
-var Öge='Dağ'.init(); //<Dağ></Dağ>
+var Öge='Dağ'.init();       //<div class="Dağ"></div>
+var Öge='dağ'.init();       //<dağ></dağ>
+var Öge='dağ bayır'.init(); //<div class="dağ bayır"></div>
 ```
 
 Öge yöntemlerini doğrudan kullanma
