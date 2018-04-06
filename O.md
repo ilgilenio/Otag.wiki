@@ -2,6 +2,7 @@
 
 | Yöntem        | Açıklama |                           
 | ------------- | --------------------------------------|
+| [[O.Page]]	| Sayfa omurgası/Geçmiş Yöneticisi.	|
 | [[O.Chain]]	| İşlevleri sırayla işler.		|
 | [[O.Time]]	| Zaman Nesnesi  			|
 | [[O.i18n]]	| Uluslararasılaştırma. 		|
