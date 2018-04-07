@@ -1,8 +1,10 @@
 Otağa Hoşgeldiniz!
 
-![Otağ Logo](https://pbs.twimg.com/media/DYfgpE8X0AAZu6h.jpg:small)
+![Otağ Logo](https://ilgilenio.github.io/Otag/img/otag.svg)
 
-Esenlikler olsun.
+
+Otağ'a girerken
+-----
 ```javascript
 var Esen='Esen'.set('Esenlikler ad₺!',{ad:'Yertinç'})
 Esen.val // {ad:"Yertinç"};
@@ -28,3 +30,8 @@ Esen.val= {ad:"Otağ'a"}
 | | | | | | | |
 |-|-|-|-|-|-|-|
 | [[Öge]] | [Öge oluşturma](Yazı.init) | [[.set]] | [[.val]] | [[.append]] | [[O]] | [[O.ready]] |
+
+Örnek tasarılar:
+-----
+1. [📙 **Atasözleri**](https://github.com/ilgilenio/ilgilenio.github.io/blob/master/Otag/ornekler/Atasozleri/README.md) Bet(Sayfa) Omurgasını ve temel Otağ yöntemlerini anlamak için kapsamlı örnek.
+2. 👉🏼 Yaptığınız tasarıyı sergilemek için yollayın.
