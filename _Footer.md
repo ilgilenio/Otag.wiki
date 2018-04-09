@@ -1,3 +1,3 @@
-|||||
-|--|--|--|--|
-|![](https://ilgilenio.github.io/Otag/img/otag.contour.svg) | Otağ™ JS | 2018 | ilgilenio® ⚙️ açık kaynak |
+| ©️ Copyright | 2018 ||
+|--|--|--|
+|![](https://ilgilenio.github.io/Otag/img/otag.svg)| Otağ™ JS | ilgilenio® ⚙️ açık kaynak |
