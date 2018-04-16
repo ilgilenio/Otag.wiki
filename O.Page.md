@@ -1,4 +1,3 @@
-> Bu Otağ alt kütüphanesi geliştirilmekte, s1.1'de tamamlanması amaçlanmaktadır.
 
 **O.Page** : **Bet(_Sayfa_) Yöneticisi**
 
@@ -17,22 +16,22 @@ Betçi.routes.karşılama='Öge'.init();
 ```
 ### Bet Taslağı
 
-Bir Öge bet olduğunda **wakeUp**, **sleep**, **pageTitle** adlı özellikleri kullanışlı duruma gelir.
+Bir Öge bet olduğunda **wake**, **idle**, **name** adlı özellikleri kullanışlı duruma gelir.
 
 |||
 |-|-|
-|**wakeUp**| Öge uyanınca çağrılacak işlev|
-|**sleep**| Öge ukuya geçerken çağrılacak işlev|
-|**pageTitle**| Bet başlığı |
+|**wake**| Öge uyanınca çağrılacak işlev|
+|**idle**| Öge uykuya geçerken çağrılacak işlev|
+|**name**| Bet başlığı |
 
 ```javascript
 ...
 Betçi.routes.atasözleri='Atasözleri Beti'.prop({
-    pageTitle:'Atasözleri Beti',
-    wakeUp:function(altyol){
+    name:'Atasözleri Beti',
+    wake:function(altyol){
         return this;
     },
-    sleep:function(){
+    idle:function(){
         return this;
     }
 })
@@ -43,14 +42,4 @@ Betçi.routes.atasözleri='Atasözleri Beti'.prop({
 .link yöntemi ile betten bete geçiş sağlanabilir.
 ```javascript
 let Bağlantı = 'a.Bağlantı'.link('atasözleri');
-```
-### Bulunak çözümlemesi
-O.Page() ilk kez çağrıldığı zaman bulunak çözümlemesi yapılır.
-Öntanımlı olarak **#/yol/altyol** şeklindedir. İsterseniz çözümleyiciyi keyfinize göre değiştirebilirsiniz. O.Page ilk kez çağırırken yapabilirsiniz.
-
-```javascript
-let çözümleyicim='?yol₺/alt₺';       // https://localhost?Yertinç/Türkiye
-let çözümleyicim='#/yol₺:alt₺';       // https://localhost/#/Merkür:Mimar%20Sinan%20Oyuntusu
-let çözümleyicim='?:yol₺/alt₺';       // https://localhost?:Türkiye/Ankara
-O.Page.bind({coz:çözümleyicim})
 ```
