@@ -34,4 +34,5 @@ Esen.val= {ad:"Otağ'a"}
 Örnek tasarılar:
 -----
 1. [📙 **Atasözleri**](https://github.com/ilgilenio/ilgilenio.github.io/blob/master/Otag/ornekler/Atasozleri/README.md) Bet(Sayfa) Omurgasını ve temel Otağ yöntemlerini anlamak için kapsamlı örnek.
-2. 👉🏼 Yaptığınız tasarıyı sergilemek için yollayın.
+2. [👤 **CodePen Görüntüleyici**](https://codepen.io/otag/pen/jxGyjr) CodePen üzerinde CodePen Profil Görüntüleyici.
+3. 👉🏼 Yaptığınız tasarıyı sergilemek için yollayın.
