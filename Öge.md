@@ -1,3 +1,5 @@
+Öge Yöntemleri
+
 Öge bir Web uygulamasının Görünüm katmanını oluşturur. Bu yüzden Otağ geliştirilirken Öge'ye önem verilmiş ve kullanışlı yöntemler tasarlamak amaçlanmıştır.
 
 | Yöntem        | Açıklama |                           
